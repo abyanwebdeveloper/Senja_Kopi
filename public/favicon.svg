@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 570">
+  <defs>
+    <clipPath id="art"><circle cx="285" cy="285" r="257"/></clipPath>
+    <clipPath id="cup"><path d="M222 206H350L343 274C340 300 320 317 292 318H282C254 317 234 300 231 274Z"/></clipPath>
+    <linearGradient id="sky" x1="285" y1="20" x2="285" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F9B72C"/>
+      <stop offset=".18" stop-color="#F69F27"/>
+      <stop offset=".24" stop-color="#F69F27"/>
+      <stop offset=".241" stop-color="#F4842B"/>
+      <stop offset=".4" stop-color="#F4842B"/>
+      <stop offset=".407" stop-color="#F06733"/>
+      <stop offset=".58" stop-color="#F06733"/>
+      <stop offset=".586" stop-color="#E9483B"/>
+      <stop offset=".78" stop-color="#E9483B"/>
+      <stop offset=".786" stop-color="#CE2B3C"/>
+      <stop offset="1" stop-color="#B01A30"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFF4D2" stop-opacity=".95"/>
+      <stop offset=".35" stop-color="#FFD37A" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#FFB347" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="285" cy="285" r="266" fill="#0B0E22"/>
+  <g clip-path="url(#art)">
+    <rect width="570" height="360" fill="url(#sky)"/>
+    <circle cx="285" cy="124" r="74" fill="url(#glow)"/>
+    <circle cx="285" cy="124" r="19" fill="#FFF9EA"/>
+    <path d="M286 150C270 160 298 168 292 182C288 192 272 196 284 208" fill="none" stroke="#FFD9A8" stroke-opacity=".78" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M10 310C70 292 120 286 175 293C225 299 245 322 292 322C338 322 352 302 398 305C448 308 488 322 560 318V580H10Z" fill="#0C1024"/>
+    <path d="M352 232C382 222 402 238 399 260C396 284 374 294 344 288" fill="none" stroke="#0A0D20" stroke-width="27" stroke-linecap="round"/>
+    <path d="M352 232C382 222 402 238 399 260C396 284 374 294 344 288" fill="none" stroke="#FBE2C2" stroke-width="12" stroke-linecap="round"/>
+    <path d="M222 206H350L343 274C340 300 320 317 292 318H282C254 317 234 300 231 274Z" fill="#FBE2C2"/>
+    <g clip-path="url(#cup)"><rect x="288" y="206" width="12" height="114" fill="#FFF4E0" fill-opacity=".65"/></g>
+    <path d="M222 206H350L343 274C340 300 320 317 292 318H282C254 317 234 300 231 274Z" fill="none" stroke="#0A0D20" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M90 352H480" stroke="#FDF8EF" stroke-width="7" stroke-linecap="round"/>
+    <text x="285" y="422" text-anchor="middle" fill="#FDF9F0" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800" letter-spacing="13" textLength="372" lengthAdjust="spacingAndGlyphs">COFFEE</text>
+    <text x="285" y="493" text-anchor="middle" fill="#FDF9F0" font-family="Georgia, serif" font-size="55" font-style="italic" font-weight="700" letter-spacing="2" textLength="170" lengthAdjust="spacingAndGlyphs">SENJA</text>
+    <path d="M182 460L185.23 468.55L194.36 468.98L187.23 474.7L189.64 483.52L182 478.5L174.36 483.52L176.77 474.7L169.64 468.98L178.77 468.55Z" fill="#FDF9F0"/>
+    <path d="M391 460L394.23 468.55L403.36 468.98L396.23 474.7L398.64 483.52L391 478.5L383.36 483.52L385.77 474.7L378.64 468.98L387.77 468.55Z" fill="#FDF9F0"/>
+  </g>
+</svg>

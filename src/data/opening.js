@@ -1,0 +1,10 @@
+export const OPENING_ISO = '2026-05-01T16:00:00+07:00';
+export const OPENING_TIMESTAMP = new Date(OPENING_ISO).getTime();
+export const OPENING_DATE_LABEL = 'Jumat, 1 Mei 2026';
+export const OPENING_TIME_LABEL = '16.00 WIB';
+export const OPENING_SHORT_LABEL = '1 Mei 2026';
+export const OPENING_MONTH_LABEL = 'Mei 2026';
+export const OPENING_DAYS_LABEL = 'Selasa – Minggu';
+export const OPENING_TIME_RANGE_LABEL = '15.00 – 23.00 WIB';
+export const OPENING_HOURS_LABEL = `${OPENING_DAYS_LABEL} · ${OPENING_TIME_RANGE_LABEL}`;
+export const WAITLIST_STORAGE_KEY = 'senja-kopi-waitlist';

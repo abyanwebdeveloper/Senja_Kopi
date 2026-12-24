@@ -1,0 +1,74 @@
+.marquee {
+  position: relative;
+  z-index: 4;
+  overflow: hidden;
+  padding: 20px 0;
+  border-top: 1px solid rgba(28, 18, 14, 0.24);
+  border-bottom: 1px solid rgba(28, 18, 14, 0.24);
+  background: linear-gradient(90deg, #f5c173 0%, #ef9c50 48%, #e67c40 100%);
+  color: #21130d;
+}
+
+.marquee__track {
+  display: flex;
+  width: max-content;
+  animation: marqueeSlide 32s linear infinite;
+}
+
+.marquee:hover .marquee__track {
+  animation-play-state: paused;
+}
+
+.marquee__group {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+}
+
+.marquee__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 30px;
+  padding-right: 30px;
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2.05vw, 1.72rem);
+  font-weight: 480;
+  line-height: 1.15;
+  letter-spacing: -0.018em;
+  white-space: nowrap;
+}
+
+.marquee__item em {
+  font-style: italic;
+  font-weight: 380;
+}
+
+.marquee__item svg {
+  flex: 0 0 auto;
+  color: rgba(33, 19, 13, 0.72);
+}
+
+@keyframes marqueeSlide {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (max-width: 600px) {
+  .marquee {
+    padding: 16px 0;
+  }
+
+  .marquee__item {
+    gap: 22px;
+    padding-right: 22px;
+  }
+
+  .marquee__item svg {
+    width: 18px;
+    height: 18px;
+  }
+}
